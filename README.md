@@ -1,6 +1,28 @@
 # cpp-python-app
 
-Учебная практика: приложение на C++ и графический интерфейс на Python.
+Учебный калькулятор. Модуль C++ выполняет сложение, вычитание, умножение и деление. Интерфейс Tkinter передаёт два числа и операцию модулю и показывает результат.
+
+## Сборка и запуск
+
+Нужны компилятор с поддержкой C++20 и Python 3 с Tkinter.
+
+Windows, в Developer PowerShell for Visual Studio с инструментами C++:
+
+```powershell
+New-Item -ItemType Directory -Force build
+cl /nologo /std:c++20 /EHsc /W4 /O2 /Fobuild\calculator.obj /Febuild\calculator.exe calculator.cpp
+python app.py
+```
+
+Linux и macOS, с установленными компилятором и Tkinter:
+
+```sh
+mkdir -p build
+c++ -std=c++20 -Wall -Wextra -O2 calculator.cpp -o build/calculator
+python3 app.py
+```
+
+Запускайте команды из корня репозитория. Например, введите `7,5` и `2`, выберите `*` и нажмите «Вычислить». Ожидаемый результат — `15`. При делении на `0` интерфейс выводит сообщение об ошибке.
 
 ## Задачи
 
