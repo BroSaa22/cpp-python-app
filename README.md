@@ -1,22 +1,17 @@
-# spp-python-app
+# cpp-python-app
 
-
-Учебная практика: приложение на SPP и графический интерфейс на Python.
-
+Учебная практика: приложение на C++ и графический интерфейс на Python.
 
 ## Задачи
 
-
 | Задача | Результат |
 | --- | --- |
-| [#1](https://github.com/BroSaa22/spp-python-app/issues/1) | Модуль SPP и пример запуска |
-| [#3](https://github.com/BroSaa22/spp-python-app/issues/3) | Интерфейс Python и вызов модуля SPP |
-| [#2](https://github.com/BroSaa22/spp-python-app/issues/2) | Сценарии и результаты тестирования |
-| [#4](https://github.com/BroSaa22/spp-python-app/issues/4) | Ревью изменений и проверка готовности |
-
+| [#1](https://github.com/BroSaa22/cpp-python-app/issues/1) | Модуль C++ и пример запуска |
+| [#3](https://github.com/BroSaa22/cpp-python-app/issues/3) | Интерфейс Python и вызов модуля C++ |
+| [#2](https://github.com/BroSaa22/cpp-python-app/issues/2) | Сценарии и результаты тестирования |
+| [#4](https://github.com/BroSaa22/cpp-python-app/issues/4) | Ревью изменений и проверка готовности |
 
 ## Работа с изменениями
-
 
 1. Создать ветку от main для конкретной задачи.
 2. Открыть pull request в main и указать номер issue, описание изменений и способ проверки.
